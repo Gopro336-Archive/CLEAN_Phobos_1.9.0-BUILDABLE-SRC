@@ -1,3 +1,25 @@
+# CLEAN Phobos 1.9.0 — Repository Archive
+
+Historical archive preserving the progression of `CLEAN_Phobos_1.9.0-BUILDABLE-SRC` across its original base repository and subsequent community updates, ordered chronologically from the earliest preserved state to the final revision.
+
+> **Note:** The default `main` branch contains a clean single-commit snapshot of **`v3`** (the final revision in this archive). The original base repository and every intermediate update are preserved with their full, unaltered commit histories in the branches listed below.
+
+---
+
+## Repository Timeline
+
+* **Base — [`fork-base`](../../tree/fork-base)** · *Original Base (`bstar16`)*
+  │ Foundational repository from which subsequent updates in this archive originated.
+  │
+* **Version 1 — [`v1`](../../tree/v1)** · *Update 01 (`ssllllll`)*
+  │ First preserved update in chronological order.
+  │
+* **Version 2 — [`v2`](../../tree/v2)** · *Update 02 (`asugbdp9w7gf-p29q3823e872t3o29387fg298d`)*
+  │ Second preserved update in chronological order.
+  │
+* **Version 3 — [`v3`](../../tree/v3)** · *Final Update 03 (`MHFNaN` — Current `main`)*
+  Latest preserved revision in the timeline, mirrored as the clean snapshot on `main`.
+
 # [CLEAN] Phobos 1.9.0 Buildable SRC & Release
 
 This source has been checked by two people, myself and a friend. My friend did not find anything as he briefly went through the files. I have scanned and gone through every file and lib, as well as replaced them to make sure it's clean. This is **safe to use.**
